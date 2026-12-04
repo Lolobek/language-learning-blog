@@ -132,7 +132,7 @@
 
 .ebook-v2 .v2-objections-heading {
     margin: 0.75rem 0 0;
-    color: var(--secondary-color);
+    color: var(--primary-color);
     text-align: center;
 }
 
@@ -359,7 +359,7 @@
 }
 
 .v2-faq-item h3 {
-    color: var(--secondary-color);
+    color: var(--primary-color);
 }
 
 .v2-faq-item p {
@@ -403,8 +403,16 @@
     text-align: center;
 }
 
+.v2-final-copy h3 {
+    margin-bottom: clamp(1.25rem, 3vw, 2rem);
+}
+
+.v2-final-copy p {
+    text-align: center;
+}
+
 .v2-final-copy h2 {
-    margin: 1.5rem 0;
+    margin: clamp(2.5rem, 5vw, 4rem) 0 1.5rem;
     color: var(--primary-color);
     text-transform: uppercase;
 }
