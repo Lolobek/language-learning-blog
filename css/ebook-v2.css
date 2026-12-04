@@ -1,3 +1,11 @@
+html {
+    scroll-behavior: smooth;
+}
+
+#oferta {
+    scroll-margin-top: 1rem;
+}
+
 .ebook-v2 {
     --v2-card: #ffffff;
     --v2-line: rgba(44, 44, 44, 0.12);
@@ -343,9 +351,15 @@
     text-align: center;
 }
 
+.v2-guarantee picture,
 .v2-guarantee > img {
+    display: block;
     width: min(100%, 850px);
     margin: 0 auto;
+}
+
+.v2-guarantee picture img {
+    width: 100%;
 }
 
 .v2-faq-grid {
@@ -404,7 +418,7 @@
 }
 
 .v2-final-copy h3 {
-    margin-bottom: clamp(1.25rem, 3vw, 2rem);
+    margin-bottom: 0.75rem;
 }
 
 .v2-final-copy p {
@@ -480,6 +494,10 @@
         padding: 0 0 2rem;
     }
 
+    .ebook-v2 section.v2-hero {
+        margin-top: 0;
+    }
+
     .ebook-v2 section {
         width: 100%;
         max-width: none;
@@ -534,6 +552,10 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
     .v2-button {
         transition: none;
     }
